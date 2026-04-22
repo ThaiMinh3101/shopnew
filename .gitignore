@@ -1,1 +1,8 @@
 .DS_Store
+
+# Composer dependencies should stay local, not in Git
+/vendor/
+
+# Runtime/generated files
+/upload/captcha/
+/update.txt
