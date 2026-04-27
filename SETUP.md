@@ -15,8 +15,10 @@ Buoc 5: tao tai khoan binh thuong tren web nhu binh thuong
 Buoc 6: vao phpMyAdmin -> database `tshopautosite_1` -> bang `users`
 Buoc 7: tim dong cua tai khoan do va sua cot `level` tu `member` thanh `admin`
 Buoc 8: dang xuat roi dang nhap lai de cap nhat quyen
-
 Lenh SQL:
 UPDATE `users` SET `level` = 'admin' WHERE `username` = 'ten_tai_khoan';
 
+Tk admin có sẵn:
+tk: admin
+mk: admin123
 Trang chinh: http://localhost/shopnew/
