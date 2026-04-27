@@ -867,11 +867,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
--- Dumping data for table shopnickv4.users: ~1 rows (approximately)
-INSERT INTO `users` (`id`, `username`, `password`, `name`, `email`, `level`, `ctv`, `ctv_account`, `ctv_boosting`, `token`, `ip`, `device`, `otp`, `token_password`, `money`, `cost`, `coin`, `total_money`, `chietkhau`, `chietkhau_banacc`, `maxprice`, `role_category`, `banned`, `telegram_id`, `telegram_token`, `status_telegram`, `create_date`, `time_session`, `login_attempts`, `provider`, `provider_id`, `secretkey`, `status_2fa`, `ref_id`, `ref_click`, `ref_money`, `ref_total_money`, `ref_amount`, `ref_ck`, `debit`, `noti_extend`, `time_request`, `gift`) VALUES
-	(2, 'chicken', '7c4a8d09ca3762af61e59520943dc26494f8941b', NULL, 'sadas@gmail.com', 'admin', 1, 1, 1, '00081fbda04119589e77caa2b431b91a', '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36', NULL, NULL, 610000, 390000, 20, 0, 0, 0, 0, NULL, 0, NULL, NULL, 0, '2024/10/25 09:02:13', '1738764153', 0, NULL, NULL, 'QJRYHTIE3C4EVLXW', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1),
-	(8, 'chicken123', '7c4a8d09ca3762af61e59520943dc26494f8941b', NULL, NULL, 'member', 0, 0, 0, 'd14b41e17a871b264bc095fab74ebcf5', '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36', NULL, NULL, 0, 0, 0, 0, 0, 0, 0, NULL, 0, NULL, NULL, 0, '2025/02/04 13:56:48', NULL, 0, NULL, NULL, 'I5ULPB6DYKMOV7QA', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-
+-- Dumping data for table shopnickv4.users: 0 rows
 -- Dumping structure for table shopnickv4.withdraw_ctv
 CREATE TABLE IF NOT EXISTS `withdraw_ctv` (
   `id` int NOT NULL AUTO_INCREMENT,
