@@ -1,24 +1,26 @@
-Buoc 1: vao XAMPP bat Apache + MySQL
-Buoc 2: vao http://localhost/phpMyAdmin/ tao database ten `tshopautosite_1` kieu utfmb4_vietnamese_ci
-Buoc 3: import file `sqlshop1.sql`
-Buoc 4: neu project chua co `vendor/` thi cai Composer va chay `composer install` ở terminal
-Nếu chưa có composer, cách cài trên máy:
+﻿Bước 1: clone hoặc copy source code vào thư mục `C:\xampp\htdocs\shopnew`
+Bước 2: mở XAMPP và bật Apache + MySQL
+Bước 3: vào http://localhost/phpMyAdmin/ tạo database tên `tshopautosite_1` kiểu `utfmb4_vietnamese_ci`
+Bước 4: import file `sqlshop1.sql`
+Bước 5: nếu project chưa có `vendor/` thì cài Composer và chạy `composer install` trong terminal
+
+Nếu chưa có Composer, cách cài trên máy:
 https://getcomposer.org/download/
-tải file Composer-Setup.exe
+Tải file Composer-Setup.exe
 cd C:\Users\Admin\shopnew
 composer install
 composer --version
 
-Neu muon nang mot tai khoan len quyen admin:
+Nếu muốn nâng một tài khoản lên quyền admin:
 
-Buoc 5: tao tai khoan binh thuong tren web nhu binh thuong
-Buoc 6: vao phpMyAdmin -> database `tshopautosite_1` -> bang `users`
-Buoc 7: tim dong cua tai khoan do va sua cot `level` tu `member` thanh `admin`
-Buoc 8: dang xuat roi dang nhap lai de cap nhat quyen
-Lenh SQL:
+Bước 6: tạo tài khoản bình thường trên web như bình thường
+Bước 7: vào phpMyAdmin -> database `tshopautosite_1` -> bảng `users`
+Bước 8: tìm dòng của tài khoản đó và sửa cột `level` từ `member` thành `admin`
+Bước 9: đăng xuất rồi đăng nhập lại để cập nhật quyền
+Lệnh SQL:
 UPDATE `users` SET `level` = 'admin' WHERE `username` = 'ten_tai_khoan';
 
-Tk admin có sẵn:
+Tài khoản admin có sẵn:
 tk: admin
 mk: admin123
-Trang chinh: http://localhost/shopnew/
+Trang chính: http://localhost/shopnew/
