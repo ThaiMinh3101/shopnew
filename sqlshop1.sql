@@ -1025,6 +1025,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
+INSERT INTO `users` (`username`, `password`, `level`, `create_date`) VALUES ('admin','f865b53623b121fd34ee5426c792e5c33af8c227','admin','2026-04-27 00:00:00');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 
